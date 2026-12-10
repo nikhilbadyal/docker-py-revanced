@@ -2,7 +2,7 @@ beautifulsoup4==4.15.0
 cloakbrowser==0.8.0
 cloudscraper==1.2.71
 environs==15.2.0
-google-play-scraper==1.2.7
+google-play-scraper==1.4.0
 lastversion==3.6.20
 loguru==0.8.0
 packaging==26.4
