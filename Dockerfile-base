@@ -1,5 +1,5 @@
 # Use Debian Trixie based slim Python image to provide GLIBC >= 2.38 required by modern tools (such as apkeep >= 1.1.0)
-ARG PYTHON_VERSION=3.15.2-slim-trixie
+ARG PYTHON_VERSION=3.15.3-slim-trixie
 
 FROM python:${PYTHON_VERSION} AS python
 
