@@ -1,5 +1,5 @@
 beautifulsoup4==4.15.0
-cloakbrowser==0.8.0
+cloakbrowser==0.8.1
 cloudscraper==1.2.71
 environs==15.3.0
 google-play-scraper==1.4.0
