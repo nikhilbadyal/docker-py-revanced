@@ -9,4 +9,4 @@ packaging==26.4
 pre-commit==4.7.0
 python-dotenv==1.2.4
 requests==2.34.2
-tqdm==4.70.1
+tqdm==4.70.2
